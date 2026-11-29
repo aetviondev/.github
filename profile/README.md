@@ -26,7 +26,7 @@ Estas cinco líneas representan la visión de crecimiento de AETVION:
 
 | División | Enfoque |
 | --- | --- |
-| **AETVION Products** | Productos digitales propios, como Synapse, una iniciativa educativa en desarrollo. |
+| **AETVION Products** | Desarrollo de productos digitales propios y nuevas soluciones tecnológicas. |
 | **AETVION Studio** | Desarrollo de software y servicios para clientes. |
 | **AETVION Labs** | Física, inteligencia artificial, ciencia y experimentación tecnológica. |
 | **AETVION Earth** | Tecnología orientada a resolver problemáticas ambientales. |
