@@ -1,52 +1,59 @@
 <div align="center">
-  <img src="https://avatars.githubusercontent.com/u/362485384?v=4" alt="AETVION — identidad orbital" width="230" />
+  <img src="https://avatars.githubusercontent.com/u/362485384?v=4" alt="AETVION" width="180" />
 
-  # A E T V I O N
+  <h1>A E T V I O N</h1>
 
-  **──────── ✦ ────────**
+  <p>──────── ✦ ────────</p>
 
-  **BEYOND THE KNOWN.**
+  <h3>Beyond the known.</h3>
 
-  Software · Ciencia · Tecnología · Innovación
-
-  Colombia · Est. 2026
+  <p><strong>Ingeniería con impacto medible.</strong></p>
+  <p>Software Engineering · Automation · Process Optimization</p>
+  <sub>Colombia · Est. 2026</sub>
 </div>
 
 ---
 
-## Sobre AETVION
+## Ingeniería al servicio de las organizaciones
 
-AETVION es una iniciativa independiente de desarrollo de software e innovación tecnológica, inspirada en la ciencia, la exploración espacial y la curiosidad por lo desconocido.
+AETVION es una iniciativa tecnológica independiente en construcción, inspirada en la ciencia, la ingeniería y la exploración de nuevas posibilidades.
 
-Buscamos transformar ideas en soluciones digitales funcionales, intuitivas y con impacto positivo.
+Nuestra misión es transformar problemas complejos en soluciones simples, eficientes y medibles mediante la ingeniería, la ciencia y la tecnología, generando valor sostenible para las personas y las organizaciones.
+
+## Studio
+
+Nuestra prioridad inicial: comprender los procesos empresariales y desarrollar soluciones tecnológicas adecuadas a sus necesidades.
+
+| Servicio | Enfoque |
+| :--- | :--- |
+| **01 / Diagnose** | Comprender el problema, analizar procesos e identificar oportunidades de mejora. |
+| **02 / Engineer** | Diseñar e implementar soluciones, integraciones y automatizaciones. |
+| **03 / Optimize** | Evaluar resultados y mejorar continuamente los sistemas. |
 
 ## Nuestro universo
 
-Estas cinco líneas representan la visión de crecimiento de AETVION:
+| División | Dirección |
+| :--- | :--- |
+| **Studio** | Ingeniería de software y optimización empresarial. |
+| **Products** | Productos digitales propios. |
+| **Labs** | Investigación y experimentación científica y tecnológica. |
+| **Earth** | Tecnología para desafíos ambientales. |
+| **Open** | Herramientas abiertas y conocimiento compartido. |
 
-| División | Enfoque |
-| --- | --- |
-| **AETVION Products** | Desarrollo de productos digitales propios y nuevas soluciones tecnológicas. |
-| **AETVION Studio** | Desarrollo de software y servicios para clientes. |
-| **AETVION Labs** | Física, inteligencia artificial, ciencia y experimentación tecnológica. |
-| **AETVION Earth** | Tecnología orientada a resolver problemáticas ambientales. |
-| **AETVION Open** | Herramientas gratuitas y proyectos de código abierto. |
+Estas divisiones representan nuestra dirección de crecimiento; su desarrollo será progresivo.
 
-## Nuestra filosofía
+## Principios
 
-- La curiosidad como origen.
-- La ciencia como inspiración.
-- La tecnología como herramienta.
-- La innovación como destino.
-
-## Estado
-
-Estamos construyendo nuestra presencia digital, nuestros productos y nuestro catálogo de servicios. Los proyectos públicos se incorporarán progresivamente a esta organización.
+- Comprender antes de construir.
+- Simplificar antes de automatizar.
+- Medir antes de afirmar.
+- Conservar evidencia y trazabilidad.
+- Construir con calidad, seguridad y responsabilidad.
 
 ---
 
 <div align="center">
-  <strong>AETVION</strong><br />
-  <em>Beyond the known.</em><br />
-  ✦
+  <p><em>La curiosidad como origen. La ciencia como inspiración.<br />La tecnología como herramienta. La innovación como destino.</em></p>
+  <p>✦</p>
+  <strong>AETVION — Beyond the known.</strong>
 </div>
